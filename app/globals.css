@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-sans), sans-serif;
+  --font-oswald: var(--font-oswald), sans-serif;
+}
+
+@layer utilities {
+  /* Carbon fiber mesh background */
+  .bg-carbon-mesh {
+    background-color: #0b0b0b;
+    background-image: 
+      linear-gradient(45deg, #121212 25%, transparent 25%), 
+      linear-gradient(-45deg, #121212 25%, transparent 25%), 
+      linear-gradient(45deg, transparent 75%, #121212 75%), 
+      linear-gradient(-45deg, transparent 75%, #121212 75%);
+    background-size: 8px 8px;
+    background-position: 0 0, 0 4px, 4px -4px, -4px 0px;
+  }
+  
+  /* Rugged asphalt road grip styling */
+  .bg-asphalt {
+    background-color: #080808;
+    background-image: radial-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 0);
+    background-size: 16px 16px;
+  }
+
+  /* Steel metal shine styling */
+  .text-metal-shine {
+    background: linear-gradient(135deg, #f5f5f7 0%, #a2a2a6 25%, #faf0e6 50%, #808085 75%, #ffffff 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 0px 2px 4px rgba(0, 0, 0, 0.8);
+  }
+
+  /* Gold/Orzo metal shine for details */
+  .text-gold-shine {
+    background: linear-gradient(135deg, #ffe57f 0%, #ffd700 25%, #b29400 50%, #ffd700 75%, #fff9e6 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 0px 2px 4px rgba(0, 0, 0, 0.8);
+  }
+  
+  /* Amber fire glowing embers */
+  .shadow-amber-glow {
+    box-shadow: 0 0 20px rgba(217, 119, 6, 0.2), 0 0 40px rgba(217, 119, 6, 0.1);
+  }
+}
+
+/* Custom scrollbar formatting */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #080808;
+}
+::-webkit-scrollbar-thumb {
+  background: #1f1f1f;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #2a2a2a;
+}
+
